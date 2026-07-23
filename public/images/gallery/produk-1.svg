@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#f0fdfa"/>
+  <rect x="150" y="100" width="100" height="100" rx="20" fill="#ccfbf1"/>
+  <text x="200" y="230" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#0d9488">Markas Gorgom</text>
+  <text x="200" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b7280">Produk 1</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "Markas Gorgom",
+  "short_name": "Markas Gorgom",
+  "description": "Kedai kopi kasual dekat Situ Gintung. Kopi santai, harga sahabat.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfdf8",
+  "theme_color": "#14b8a6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "lifestyle"],
+  "lang": "id",
+  "dir": "ltr"
+}
