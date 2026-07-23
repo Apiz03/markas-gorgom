@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://markasgorgom.com"),
+  metadataBase: new URL("https://markas-gorgom.vercel.app"),
   title: {
     default: `${brandConfig.name} - ${brandConfig.tagline}`,
     template: `%s | ${brandConfig.name}`,
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://markasgorgom.com",
+    url: "https://markas-gorgom.vercel.app",
     siteName: brandConfig.name,
     title: `${brandConfig.name} - ${brandConfig.tagline}`,
     description: brandConfig.description,
