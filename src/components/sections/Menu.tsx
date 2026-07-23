@@ -66,6 +66,7 @@ export const Menu = () => {
                 transition={{ duration: 0.4, delay: i * 0.03, ease: [0.25, 0.1, 0.25, 1] }}
               >
                 <MenuItemCard
+                  id={item.id}
                   name={item.name}
                   price={item.price}
                   category={item.category}

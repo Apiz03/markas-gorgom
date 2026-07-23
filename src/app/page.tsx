@@ -1,3 +1,6 @@
+'use client';
+
+import { useState } from 'react';
 import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
@@ -7,11 +10,14 @@ import { Reviews } from "@/components/sections/Reviews";
 import { Location } from "@/components/sections/Location";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
+import { CartDrawer } from "@/components/ui/CartDrawer";
 
 export default function Home() {
+  const [cartOpen, setCartOpen] = useState(false);
+
   return (
     <>
-      <Navbar />
+      <Navbar onCartClick={() => setCartOpen(true)} />
       <main id="main-content" className="flex-1">
         <Hero />
         <About />
@@ -22,6 +28,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <CartDrawer open={cartOpen} onClose={() => setCartOpen(false)} />
     </>
   );
 }
