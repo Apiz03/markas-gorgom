@@ -65,7 +65,7 @@ export const Location = () => (
             className="absolute inset-0 w-full h-full border-0"
             allowFullScreen
             loading="lazy"
-            referrerPolicy="strict-origin-when-cross-origin"
+            referrerPolicy="no-referrer-when-downgrade"
           />
         </div>
       </div>
