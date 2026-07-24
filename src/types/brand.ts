@@ -17,7 +17,7 @@ export const brandConfig: BrandConfig = {
   name: 'Markas Gorgom',
   tagline: 'Kopi Santai, Harga Sahabat',
   description: 'Kedai kopi kasual dekat Situ Gintung. Suasana sejuk & asri, harga bersahabat buat mahasiswa & anak muda.',
-  logo: '/images/logo/markas-gorgom-logo.svg',
+  logo: '/images/logo/robotgorgom.jpg',
   mascot: '/images/mascot/maskot-tokusatsu.svg',
   colors: {
     primary: '#6F4E37',

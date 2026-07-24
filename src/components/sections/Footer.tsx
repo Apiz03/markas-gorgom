@@ -11,7 +11,7 @@ export const Footer = () => (
           <div className="md:col-span-5 space-y-5">
             <Link href="/" className="flex items-center gap-3 text-xl font-bold" aria-label="Markas Gorgom - Beranda">
               <div className="w-10 h-10 rounded-xl overflow-hidden ring-2 ring-white/20">
-                <Image src="/images/logo/gorgom.jpg" alt="Markas Gorgom Logo" width={40} height={40} className="w-full h-full object-cover" />
+                <Image src="/images/logo/robotgorgom.jpg" alt="Markas Gorgom Logo" width={40} height={40} className="w-full h-full object-cover" />
               </div>
               <span className="text-white">Markas Gorgom</span>
             </Link>

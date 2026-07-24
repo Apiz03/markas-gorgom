@@ -67,7 +67,7 @@ export const Navbar = ({ onCartClick }: NavbarProps) => {
           className="flex items-center gap-3 shrink-0"
         >
           <div className="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-brand-brown-500 flex items-center justify-center shadow-sm overflow-hidden ring-2 ring-white/80">
-            <Image src="/images/logo/gorgom.jpg" alt="" width={40} height={40} className="w-full h-full object-cover" />
+            <Image src="/images/logo/robotgorgom.jpg" alt="" width={40} height={40} className="w-full h-full object-cover" />
           </div>
           <span className="font-bold text-lg md:text-xl text-text-dark tracking-tight">Markas Gorgom</span>
         </Link>
