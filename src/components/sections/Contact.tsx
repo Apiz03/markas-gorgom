@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { Container } from '@/components/ui/Container';
 import { contactInfo } from '@/data/contact';
 
@@ -58,8 +59,12 @@ export const Contact = () => (
             rel="noopener noreferrer"
             className="group relative bg-white rounded-2xl border border-stone-200/60 p-6 md:p-8 flex flex-col items-center text-center space-y-4 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 shadow-sm"
           >
-            <div className="w-14 h-14 rounded-2xl bg-brand-brown-50 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform duration-300">
-              <span>{card.icon}</span>
+            <div className="w-14 h-14 rounded-2xl bg-brand-brown-50 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              {card.label === 'WhatsApp' ? (
+                <Image src="/icons/whatsapp.png" alt="" width={28} height={28} className="w-7 h-7" />
+              ) : (
+                <span className="text-2xl">{card.icon}</span>
+              )}
             </div>
             <div className="space-y-1.5">
               <h3 className="font-semibold text-text-dark text-base">{card.label}</h3>

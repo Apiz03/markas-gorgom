@@ -1,6 +1,7 @@
 'use client';
 
 import { motion, AnimatePresence } from 'framer-motion';
+import Image from 'next/image';
 import { useCart } from '@/context/CartContext';
 import { formatPrice } from '@/lib/utils';
 import { contactInfo } from '@/data/contact';
@@ -142,7 +143,7 @@ export const CartDrawer = ({ open, onClose }: CartDrawerProps) => {
                   rel="noopener noreferrer"
                   className="w-full flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-base font-semibold text-white bg-green-600 hover:bg-green-700 active:bg-green-800 transition-all shadow-lg shadow-green-600/20 hover:shadow-xl hover:shadow-green-600/25 active:scale-[0.98]"
                 >
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.298-.52.298-.174 0-.345-.1-.517-.298-.17-.198-.34-.397-.487-.595-.276-.37-.014-.454-.13-.744-.156-.404-.735-.74-1.07-1.103-.087-.094-.185-.192-.282-.293-.099-.101-.175-.182-.233-.256-.057-.074-.11-.138-.29-.22-.462-.212-1.06-.354-1.275-.427-.214-.074-.43-.136-.772-.257-1.636-.578-2.646-1.636-3.286-2.417-.174-.213-.373-.35-.65-.532-.49-.31-.986-.58-1.477-.83-.56-.276-.92-.513-1.28-.74-.206-.13-.41-.258-.608-.38-.197-.122-.37-.24-.54-.355-.19-.13-.37-.255-.54-.374-.17-.118-.34-.23-.503-.34-.163-.113-.317-.22-.463-.32-.147-.1-.28-.195-.404-.28-.124-.085-.23-.167-.32-.24-.108-.086-.21-.157-.292-.22-.082-.06-.15-.117-.198-.17-.048-.05-.09-.097-.124-.14-.035-.04-.067-.077-.087-.11-.02-.03-.035-.057-.05-.08-.015-.023-.03-.043-.035-.055-.006-.01-.013-.02-.01-.03.004-.013.015-.027.02-.037.006-.012.01-.02.01-.025 0-.007-.005-.012-.01-.017-.004-.004-.01-.008-.012-.012-.002-.004-.003-.006-.004-.009-.002-.003-.003-.006-.004-.008 0-.003-.001-.005-.001-.007 0-.002 0-.004-.001-.006-.001-.002-.002-.004-.002-.005 0 0 0 0 0 0"/></svg>
+                  <Image src="/icons/whatsapp.png" alt="" width={20} height={20} className="w-5 h-5" />
                   Checkout via WhatsApp
                 </a>
                 <p className="text-xs text-text-muted text-center">
