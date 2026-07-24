@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     description: brandConfig.description,
     images: [
       {
-        url: "/images/og-image.svg",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: brandConfig.name,
@@ -66,10 +66,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${brandConfig.name} - ${brandConfig.tagline}`,
     description: brandConfig.description,
-    images: ["/images/og-image.svg"],
+    images: ["/images/og-image.jpg"],
   },
   verification: {
-    google: "google-site-verification-code",
+    google: "CMTIB4P9o6PdBgNMWwanMJ5_xpdB01jp_fWxPEIYpFA",
   },
 };
 
@@ -85,6 +85,58 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://markas-gorgom.vercel.app/#website",
+        url: "https://markas-gorgom.vercel.app",
+        name: "Markas Gorgom",
+        alternateName: "Markas Gorgom - Kopi Santai, Harga Sahabat",
+        description: brandConfig.description,
+        inLanguage: "id-ID",
+        publisher: {
+          "@type": "Organization",
+          "@id": "https://markas-gorgom.vercel.app/#organization",
+          name: "Markas Gorgom",
+          url: "https://markas-gorgom.vercel.app",
+          logo: {
+            "@type": "ImageObject",
+            url: "https://markas-gorgom.vercel.app/images/logo/robotgorgom.jpg",
+          },
+        },
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://markas-gorgom.vercel.app/#business",
+        name: "Markas Gorgom",
+        description: brandConfig.description,
+        url: "https://markas-gorgom.vercel.app",
+        telephone: "+6287781023717",
+        image: "https://markas-gorgom.vercel.app/images/logo/robotgorgom.jpg",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Jl. Kali Situgintung Barat",
+          addressLocality: "Cireundeu, Ciputat Timur",
+          addressRegion: "Tangerang Selatan",
+          postalCode: "15419",
+          addressCountry: "ID",
+        },
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            opens: "11:00",
+            closes: "00:00",
+          },
+        ],
+        servesCuisine: "Kopi & Cemilan",
+        priceRange: "Rp",
+      },
+    ],
+  };
+
   return (
     <html lang="id" className={`${inter.variable} antialiased`}>
       <head>
@@ -93,6 +145,10 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
         <link rel="apple-touch-icon" href="/icons/icon-192.png" />
         <link rel="manifest" href="/manifest.json" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </head>
       <body className="min-h-screen flex flex-col bg-bg-cream text-text-dark font-sans antialiased">
         <CartProvider>
