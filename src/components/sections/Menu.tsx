@@ -75,7 +75,7 @@ export const Menu = () => {
                   setSearchQuery('');
                 }}
                 className={`flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-200 whitespace-nowrap ${
-                  activeCategory === cat
+                  activeCategory === cat && !searchQuery.trim()
                     ? 'bg-brand-brown-500 text-white shadow-md shadow-brand-brown-200'
                     : 'bg-white text-text-muted hover:text-text-dark hover:bg-stone-100 border border-stone-200/60 shadow-sm'
                 }`}
