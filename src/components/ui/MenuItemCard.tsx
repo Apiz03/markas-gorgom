@@ -7,10 +7,11 @@ interface MenuItemCardProps {
   price: number;
   category: string;
   popular?: boolean;
+  showCategory?: boolean;
   onOrder?: () => void;
 }
 
-export const MenuItemCard = ({ id, name, price, popular, onOrder }: MenuItemCardProps) => {
+export const MenuItemCard = ({ id, name, price, category, popular, showCategory, onOrder }: MenuItemCardProps) => {
   const { addItem } = useCart();
 
   return (
@@ -35,6 +36,11 @@ export const MenuItemCard = ({ id, name, price, popular, onOrder }: MenuItemCard
           <span className="font-bold text-brand-accent-600 whitespace-nowrap flex-shrink-0 text-sm md:text-base tabular-nums">
             {formatPrice(price)}
           </span>
+          {showCategory && (
+            <span className="text-xs text-text-muted bg-stone-100 px-2 py-0.5 rounded-full">
+              {category}
+            </span>
+          )}
         </div>
 
         <div className="mt-auto space-y-2">
